@@ -1,5 +1,7 @@
 # @kooperativa_team/mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kooperativa-team-kooperativa-mcp-f651629b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kooperativa-team-kooperativa-mcp-f651629b)
+
 MCP (Model Context Protocol) server for the [Kooperativa](https://kooperativa.io) API.
 
 Gives any MCP-compatible AI assistant (Claude Desktop, Kiro, Cursor, Windsurf, Kilo, etc.) direct access to Kooperativa's B2B data lake: enrich and search professional profiles and companies, surface hiring signals and recent job changes, resolve an email address to a profile, and manage webhook monitors, all from a conversation.
